@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل أطقم الإلكترونيات | Lampatronics & Micro Ohm</title>
+<meta name="description" content="تقرير منظم لأطقم (kits) الإلكترونيات والأردوينو المتوفرة في متجري Lampatronics و Micro Ohm في مصر بالأسعار بالجنيه المصري.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0e1a; --bg2:#10172b; --card:#141d36; --card2:#19244a;
+    --accent:#6366f1; --accent2:#06b6d4; --accent3:#ec4899;
+    --green:#22c55e; --red:#f43f5e; --amber:#f59e0b;
+    --text:#e8edf7; --muted:#97a3c2; --line:rgba(255,255,255,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Tajawal','Cairo',sans-serif;background:var(--bg);color:var(--text);
+    line-height:1.6;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(900px 500px at 85% -5%,rgba(99,102,241,.18),transparent),
+                     radial-gradient(800px 500px at 0% 0%,rgba(236,72,153,.12),transparent);
+    background-attachment:fixed;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+  header{padding:54px 0 26px;text-align:center}
+  .badge{display:inline-flex;gap:8px;align-items:center;background:rgba(6,182,212,.12);
+    border:1px solid rgba(6,182,212,.3);color:var(--accent2);font-weight:700;
+    padding:7px 16px;border-radius:999px;font-size:.85rem;margin-bottom:18px}
+  h1{font-family:'Cairo',sans-serif;font-size:clamp(1.9rem,5vw,3rem);font-weight:800;
+    line-height:1.2;background:linear-gradient(120deg,#fff,#a5b4fc 60%,#f9a8d4);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  header p{color:var(--muted);max-width:700px;margin:14px auto 0;font-size:1.05rem}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+  .stat b{display:block;font-family:'Cairo';font-size:1.7rem;font-weight:800;color:#fff}
+  .stat span{color:var(--muted);font-size:.85rem}
+  .controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:26px 0 18px;
+    position:sticky;top:0;z-index:20;background:rgba(10,14,26,.9);backdrop-filter:blur(10px);
+    padding:14px;border-radius:16px;border:1px solid var(--line)}
+  .search{flex:1;min-width:220px;position:relative}
+  .search input{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--text);
+    padding:13px 16px 13px 44px;border-radius:12px;font-family:inherit;font-size:1rem;outline:none}
+  .search input:focus{border-color:var(--accent)}
+  .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.5}
+  .filters{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{background:var(--bg2);border:1px solid var(--line);color:var(--muted);
+    padding:10px 16px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:600;
+    font-size:.9rem;transition:.2s;white-space:nowrap}
+  .chip:hover{color:#fff;border-color:var(--accent)}
+  .chip.active{background:linear-gradient(120deg,var(--accent),var(--accent3));color:#fff;border-color:transparent}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin:8px 0 40px}
+  .card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);
+    border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px;
+    transition:transform .2s,border-color .2s,box-shadow .2s;position:relative;overflow:hidden}
+  .card:hover{transform:translateY(-4px);border-color:rgba(99,102,241,.5);
+    box-shadow:0 18px 40px -18px rgba(99,102,241,.5)}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3))}
+  .ctop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .cat-tag{font-size:.72rem;font-weight:700;padding:5px 11px;border-radius:999px;white-space:nowrap}
+  .t-starter{background:rgba(99,102,241,.15);color:#a5b4fc}
+  .t-sensor{background:rgba(6,182,212,.15);color:#67e8f9}
+  .t-robot{background:rgba(236,72,153,.15);color:#f9a8d4}
+  .t-component{background:rgba(245,158,11,.15);color:#fcd34d}
+  .t-board{background:rgba(34,197,94,.15);color:#86efac}
+  .t-tool{background:rgba(168,85,247,.15);color:#d8b4fe}
+  .t-wireless{background:rgba(244,63,94,.15);color:#fda4af}
+  .card h3{font-family:'Cairo';font-size:1.04rem;font-weight:700;color:#fff;line-height:1.4}
+  .card .desc{color:var(--muted);font-size:.88rem;flex:1}
+  .cbot{display:flex;justify-content:space-between;align-items:center;margin-top:6px;
+    padding-top:14px;border-top:1px solid var(--line)}
+  .price{font-family:'Cairo';font-weight:800;font-size:1.25rem;color:#fff}
+  .price small{font-size:.72rem;color:var(--accent2);font-weight:700}
+  .price .old{font-size:.8rem;color:var(--muted);text-decoration:line-through;font-weight:600;margin-inline-start:6px}
+  .store{font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:5px}
+  .visit{display:inline-flex;align-items:center;gap:6px;background:var(--bg2);
+    border:1px solid var(--line);color:var(--accent2);text-decoration:none;font-weight:700;
+    font-size:.85rem;padding:9px 14px;border-radius:10px;transition:.2s;justify-content:center}
+  .visit:hover{background:var(--accent);color:#fff;border-color:transparent}
+  .stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0 46px}
+  .sbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .sbox h4{font-family:'Cairo';color:#fff;font-size:1.15rem;margin-bottom:6px}
+  .sbox p{color:var(--muted);font-size:.88rem;margin-bottom:12px}
+  .sbox a{color:var(--accent2);text-decoration:none;font-weight:700;font-size:.88rem}
+  h2.section{font-family:'Cairo';font-size:1.6rem;font-weight:800;margin:38px 0 6px;
+    display:flex;align-items:center;gap:10px}
+  h2.section::before{content:"";width:5px;height:26px;border-radius:4px;
+    background:linear-gradient(var(--accent),var(--accent3))}
+  .section-sub{color:var(--muted);margin-bottom:18px}
+  .empty{text-align:center;padding:50px;color:var(--muted);grid-column:1/-1}
+  footer{border-top:1px solid var(--line);padding:30px 0 50px;text-align:center;color:var(--muted);font-size:.88rem}
+  footer b{color:var(--text)}
+  .note{background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.25);
+    border-radius:14px;padding:16px 18px;color:#fcd34d;font-size:.9rem;margin:20px 0}
+  @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">🇪🇬 دليل الإلكترونيات في مصر</span>
+    <h1>أطقم الإلكترونيات<br>Lampatronics &amp; Micro Ohm</h1>
+    <p>تقرير منظَّم لأطقم (Kits) الإلكترونيات والأردوينو والروبوتات والمستشعرات المتوفرة في متجري <b>Lampatronics</b> و <b>Micro Ohm</b> المصريين، مع الأسعار بالجنيه المصري وروابط الشراء المباشرة.</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b id="st-count">0</b><span>طقم</span></div>
+    <div class="stat"><b>2</b><span>متجر</span></div>
+    <div class="stat"><b id="st-min">—</b><span>أرخص سعر (ج.م)</span></div>
+    <div class="stat"><b id="st-max">—</b><span>أعلى سعر (ج.م)</span></div>
+  </div>
+
+  <div class="controls">
+    <div class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="search" placeholder="ابحث عن طقم... (مثلاً: أردوينو، حساسات، روبوت)">
+    </div>
+    <div class="filters" id="filters"></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <h2 class="section">المتجران</h2>
+  <p class="section-sub">المتجران اللذان تمت تغطيتهما في هذا التقرير.</p>
+  <div class="stores">
+    <div class="sbox">
+      <h4>Lampatronics</h4>
+      <p>متجر إلكترونيات مصري واسع التشكيلة: أردوينو، مستشعرات، موديولات، روبوتات، أدوات، ومكوّنات. أسعار بالجنيه المصري وتوصيل داخل مصر.</p>
+      <a href="https://lampatronics.com/" target="_blank" rel="noopener">زيارة المتجر ↗</a>
+    </div>
+    <div class="sbox">
+      <h4>Micro Ohm Electronics</h4>
+      <p>متجر مصري متخصص في الأردوينو والراسبري باي والـ Jetson Nano والمكوّنات. خصومات متكررة وتوصيل بالدفع عند الاستلام.</p>
+      <a href="https://microohm-eg.com/" target="_blank" rel="noopener">زيارة المتجر ↗</a>
+    </div>
+  </div>
+
+  <div class="note">
+    💡 <b>ملاحظة:</b> الأسعار تقريبية ومأخوذة من الموقعين وقت إعداد التقرير وقد تتغيّر. أسعار <b>Micro Ohm</b> مأخوذة من نتائج البحث لأن الموقع محمي بنظام تحقّق (Cloudflare) يمنع القراءة الآلية المباشرة. يُنصح بالتأكد من السعر والتوفّر من المتجر قبل الشراء. الأسعار بالجنيه المصري (ج.م).
+  </div>
+
+  <footer>
+    <p>📋 تقرير من إعداد <b>إسلام</b> لـ <b>محمود نجيب</b> • البيانات من متجري Lampatronics و Micro Ohm.</p>
+    <p style="margin-top:8px;opacity:.7">آخر تحديث: <span id="date"></span></p>
+  </footer>
+</div>
+
+<script>
+const KITS = [
+  // ===== Lampatronics =====
+  {n:"Arduino Package Learning Kit",d:"طقم تعلّم أردوينو متكامل بكل المكوّنات للمبتدئين والمشاريع.",p:1400,old:1750,s:"Lampatronics",cat:"starter",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Robotic Arm 5 DOF (Full Kit With Motor)",d:"ذراع روبوت 5 درجات حرية كامل بالموتورات، لمشاريع الروبوتات المتقدّمة.",p:1800,old:2200,s:"Lampatronics",cat:"robot",u:"https://lampatronics.com/product?name=kit"},
+  {n:"4WD Mobile Robot Car Kit",d:"طقم سيارة روبوت بأربع عجلات دفع، أساس مثالي لمشاريع الحركة والتتبّع.",p:1600,old:null,s:"Lampatronics",cat:"robot",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Micro:bit Board V1.3B Kit",d:"طقم لوحة Micro:bit التعليمية، رائع للطلاب وتعلّم البرمجة.",p:1450,old:null,s:"Lampatronics",cat:"board",u:"https://lampatronics.com/product?name=kit"},
+  {n:"NodeMCU ESP8266 WiFi Development Kit",d:"طقم تطوير NodeMCU بواي فاي مدمج (CH340)، لمشاريع إنترنت الأشياء.",p:200,old:340,s:"Lampatronics",cat:"board",u:"https://lampatronics.com/product?name=kit"},
+  {n:"EMG Module – Muscle Signal Sensor Kit",d:"طقم حسّاس إشارات العضلات (EMG)، لمشاريع الأطراف الصناعية والطب الحيوي.",p:1100,old:1600,s:"Lampatronics",cat:"sensor",u:"https://lampatronics.com/product?name=kit"},
+  {n:"RFID Kit 13.56MHz Read/Writer + Card & Tag",d:"طقم RFID للقراءة والكتابة مع كارت وتاج، لمشاريع التحكّم في الدخول.",p:75,old:140,s:"Lampatronics",cat:"sensor",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Wireless RF Kit 433MHz (TX + RX)",d:"طقم إرسال واستقبال لاسلكي 433 ميجا، للتحكّم عن بُعد البسيط.",p:50,old:55,s:"Lampatronics",cat:"wireless",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Wireless RF Kit APC220 + USB Adapter",d:"موديول اتصال تسلسلي لاسلكي APC220 مع محوّل USB، لمدى أبعد.",p:1250,old:null,s:"Lampatronics",cat:"wireless",u:"https://lampatronics.com/product?name=kit"},
+  {n:"LED Box Kit (5mm & 3mm) + Storage Box",d:"تشكيلة LED بمقاسين مع علبة تخزين مجانية، أساسي لأي ورشة.",p:70,old:75,s:"Lampatronics",cat:"component",u:"https://lampatronics.com/product?name=kit"},
+  {n:"USB Mini Humidifier Driver Kit (Full)",d:"طقم مرذاذ/مرطّب USB كامل بدائرة التشغيل، لمشاريع الضباب والترطيب.",p:120,old:180,s:"Lampatronics",cat:"component",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Oscilloscope Probe Cable Kit (P6100 100MHz)",d:"طقم بروب أوسيلوسكوب 100 ميجا قابل للتبديل 1X/10X (قطعتين).",p:750,old:null,s:"Lampatronics",cat:"tool",u:"https://lampatronics.com/product?name=kit"},
+  {n:"3in1 HDMI Adaptor Cable Kit (1.5m)",d:"طقم كابل HDMI 3 في 1 (عادي/ميني/مايكرو) بطول 1.5 متر.",p:135,old:200,s:"Lampatronics",cat:"tool",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Mini Drill Rotary Tool Kit (105 Pcs)",d:"طقم إكسسوارات دريل صغير 105 قطعة، للحفر والتلميع والتقطيع.",p:200,old:null,s:"Lampatronics",cat:"tool",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Drum Sanding Kit (51 Pcs)",d:"طقم رؤوس تنعيم 51 قطعة لأدوات الدريل الدوّارة.",p:235,old:null,s:"Lampatronics",cat:"tool",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Polishing Rotary Tool Kit (12 Pcs)",d:"طقم تلميع 12 قطعة للأدوات الدوّارة.",p:170,old:null,s:"Lampatronics",cat:"tool",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Quartz Abrasive Rotary Tool Kit (12 Pcs)",d:"طقم رؤوس كاشطة كوارتز 12 قطعة للأدوات الدوّارة.",p:150,old:null,s:"Lampatronics",cat:"tool",u:"https://lampatronics.com/product?name=kit"},
+  {n:"Drill Kit Chuck + Electric Drill Bit Collet",d:"طقم ظرف دريل ولقم كهربائية للتثبيت الدقيق.",p:110,old:null,s:"Lampatronics",cat:"tool",u:"https://lampatronics.com/product?name=kit"},
+
+  // ===== Micro Ohm =====
+  {n:"Arduino Starter Kit AK5 (UNO R3 Upgraded)",d:"طقم بداية أردوينو محدّث مبني على UNO R3، النسخة المطوّرة AK5.",p:1500,old:null,s:"Micro Ohm",cat:"starter",u:"https://microohm-eg.com/arduino-starter-kit-arduino-learning-kit-by-micro-ohm-ak4/"},
+  {n:"Arduino Learning Kit AK2",d:"طقم تعلّم أردوينو AK2 بمكوّنات أساسية للمبتدئين.",p:null,old:null,s:"Micro Ohm",cat:"starter",u:"https://microohm-eg.com/arduino-starter-kit-arduino-learning-kit-ak2/"},
+  {n:"37 in 1 Sensors Kit (Arduino)",d:"طقم 37 حسّاساً متنوّعاً متوافق مع الأردوينو، الأشهر للتعلّم والتجارب.",p:950,old:null,s:"Micro Ohm",cat:"sensor",u:"https://microohm-eg.com/in-1-sensors-kit-compatible-with-arduino/"},
+  {n:"NVIDIA Jetson Nano 4GB Developer Kit",d:"كمبيوتر تطوير ذكاء اصطناعي قوي بـ 4GB، لتشغيل شبكات عصبية متعدّدة.",p:null,old:null,s:"Micro Ohm",cat:"board",u:"https://microohm-eg.com/nvidia-jetson-nano-4gb-developer-kit-b01/"},
+  {n:"NVIDIA Jetson Nano 2GB Developer Kit",d:"نسخة 2GB الاقتصادية من Jetson Nano لتطبيقات الـ AI على الحافة.",p:null,old:null,s:"Micro Ohm",cat:"board",u:"https://microohm-eg.com/nvidia-jetson-nano-2gb-developer-kit/"},
+  {n:"4 DOF Aluminum Robot Arm Kit (4× MG996)",d:"ذراع روبوت ألومنيوم 4 درجات حرية مع 4 موتور سيرفو MG996 وقابض.",p:3900,old:null,s:"Micro Ohm",cat:"robot",u:"https://microohm-eg.com/product-tag/robot-arm-kit/"},
+  {n:"DIY Acrylic Robot Arm Kit (no Servo/Board)",d:"هيكل ذراع روبوت أكريليك (بدون سيرفو ولوحة)، للتجميع والتخصيص.",p:285,old:290,s:"Micro Ohm",cat:"robot",u:"https://microohm-eg.com/product/arduino-starter-kit-arduino-learning-kit-by-micro-ohm-ak4/"},
+  {n:"DIY Wood Robot Arm Kit (no Servo/Board)",d:"هيكل ذراع روبوت خشبي (بدون سيرفو ولوحة)، خيار اقتصادي للتجميع.",p:null,old:null,s:"Micro Ohm",cat:"robot",u:"https://microohm-eg.com/diy-wood-robot-arm-manipulator-mechanical-arm-kit-not-including-servo-and-board/"},
+  {n:"MAX7219 Dot Matrix DIY Kit",d:"طقم موديول مصفوفة نقطية 8×8 بمتحكّم MAX7219، للعرض والإضاءة.",p:null,old:null,s:"Micro Ohm",cat:"component",u:"https://microohm-eg.com/max7219-dot-matrix-module-microcontroller-module-diy-kit/"},
+  {n:"Capacitor Kit 120pcs (12 Values)",d:"تشكيلة مكثّفات 120 قطعة بـ12 قيمة (0.22µF–470µF)، أساسية للورشة.",p:80,old:null,s:"Micro Ohm",cat:"component",u:"https://microohm-eg.com/capacitor-kit-120pcs-12-values/"},
+  {n:"600pcs Metal Film Resistor Kit (30 Kinds)",d:"طقم مقاومات فيلم معدني 600 قطعة بـ30 نوعاً، دقّة 1% قدرة 1/4 وات.",p:null,old:null,s:"Micro Ohm",cat:"component",u:"https://microohm-eg.com/600-pcs-carbon-resistor-kit-5-tolerance-1-4w/"},
+  {n:"140pcs U-Shape Breadboard Jumper Kit",d:"طقم 140 سلكة توصيل على شكل U مقصوصة ومجهّزة للبريد بورد.",p:null,old:null,s:"Micro Ohm",cat:"component",u:"https://microohm-eg.com/140-pcs-u-shape-solderless-breadboard-jumper-cable-wire-kit/"},
+  {n:"5V Kit DC Input to Breadboard (7805)",d:"طقم منظّم جهد 5 فولت (7805) لتغذية البريد بورد مباشرةً.",p:null,old:null,s:"Micro Ohm",cat:"component",u:"https://microohm-eg.com/5v-kit-dc-input-voltage-to-breadboard/"},
+  {n:"Micro Ohm Workbench Kit",d:"طقم أدوات وإكسسوارات منضدة العمل عالية الجودة من Micro Ohm.",p:null,old:null,s:"Micro Ohm",cat:"tool",u:"https://microohm-eg.com/micro-ohm-kit/"}
+];
+
+const CATS = {all:"الكل",starter:"أطقم بداية",sensor:"حسّاسات",robot:"روبوتات",board:"لوحات",component:"مكوّنات",wireless:"لاسلكي",tool:"أدوات"};
+const TAGCLS = {starter:"t-starter",sensor:"t-sensor",robot:"t-robot",board:"t-board",component:"t-component",wireless:"t-wireless",tool:"t-tool"};
+
+let activeCat="all", q="";
+const grid=document.getElementById('grid');
+const filtersEl=document.getElementById('filters');
+
+Object.keys(CATS).forEach(c=>{
+  const b=document.createElement('button');
+  b.className='chip'+(c==='all'?' active':'');
+  b.textContent=CATS[c];
+  b.onclick=()=>{activeCat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');render();};
+  filtersEl.appendChild(b);
+});
+
+document.getElementById('search').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render();});
+
+function priceHtml(k){
+  if(k.p===null) return `<div class="price" style="font-size:.95rem;color:var(--muted)">السعر بالموقع</div>`;
+  const old = k.old? `<span class="old">${k.old.toLocaleString('en')}</span>`:'';
+  return `<div class="price">${k.p.toLocaleString('en')} <small>ج.م</small>${old}</div>`;
+}
+
+function render(){
+  const list=KITS.filter(k=>(activeCat==='all'||k.cat===activeCat)&&
+    (q===''||k.n.toLowerCase().includes(q)||k.d.toLowerCase().includes(q)||k.s.toLowerCase().includes(q)));
+  grid.innerHTML = list.length? list.map(k=>`
+    <div class="card">
+      <div class="ctop">
+        <span class="cat-tag ${TAGCLS[k.cat]}">${CATS[k.cat]}</span>
+        <span class="store">🏬 ${k.s}</span>
+      </div>
+      <h3>${k.n}</h3>
+      <p class="desc">${k.d}</p>
+      <div class="cbot">
+        ${priceHtml(k)}
+        <a class="visit" href="${k.u}" target="_blank" rel="noopener">عرض ↗</a>
+      </div>
+    </div>`).join('') : `<div class="empty">لا توجد نتائج مطابقة لبحثك 🔍</div>`;
+}
+
+const prices=KITS.filter(k=>k.p!==null).map(k=>k.p);
+document.getElementById('st-count').textContent=KITS.length;
+document.getElementById('st-min').textContent=Math.min(...prices).toLocaleString('en');
+document.getElementById('st-max').textContent=Math.max(...prices).toLocaleString('en');
+document.getElementById('date').textContent=new Date().toLocaleDateString('ar-EG',{year:'numeric',month:'long',day:'numeric'});
+render();
+</script>
+</body>
+</html>
